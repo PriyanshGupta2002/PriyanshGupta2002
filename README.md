@@ -6,7 +6,7 @@
 <p align="center">
   <img src="./assets/dark.svg" width="100%" alt="Priyansh Gupta — Developer Profile" />
 </p>
-- 👨‍💻 All of my projects are available at https://priyanshgupta2002.github.io/personal/
+- 👨‍💻 All of my projects are available at https://portfolio-v2-sigma-seven-58.vercel.app/
 
 - 💬 Ask me about **react, nextjs 13.4, express, mongodb, nodejs**
 
